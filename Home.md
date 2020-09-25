@@ -1,5 +1,5 @@
 ## Introduction
-A command-line bound implementation of secure synchronous lightweight chatroom with zero logging and total transience built using WebSockets, Fernet Cryptography, Asyncio and Prompt Toolkit
+Sanctuary Zero is the command-line bound implementation of secure synchronous lightweight chatroom with zero logging and total transience built using WebSockets, Fernet Cryptography, Asyncio and Prompt Toolkit
 
 ## Features
 1.  Provides real-time conversation using synchronous WebSocket objects
